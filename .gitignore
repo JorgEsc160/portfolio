@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Build output (GitHub Actions rebuilds it)
+_site/
+dist/
+
+# Design tool working files and screenshots
+.taste-skill/
+shots/
+
+# Personal originals: ignore everything except the two files the site uses
+images/*
+!images/jorge-escudero.jpg
+documents/*
+!documents/jorge-escudero-cv.pdf
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.claude/settings.local.json
+
+# Logs, caches and temporary files
+*.log
+.cache/
+.npm/
+coverage/
+*.tmp
+*.bak
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini

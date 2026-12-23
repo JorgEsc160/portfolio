@@ -1,0 +1,54 @@
+/* Tailwind v4, compiled with the CLI: npm run build:css -> assets/site.css
+   No preflight: the skill's system.css is the base layer and the gate checks against it.
+   The theme holds the skill's dealt palette (teal-on-paper), type (Host Grotesk, JetBrains Mono) and spacing scale. */
+@layer theme, utilities;
+@import "tailwindcss/theme.css" layer(theme) theme(static);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+
+@source "../index.html";
+@source "../assets/site.js";
+
+@theme {
+  /* reset Tailwind's defaults so only the skill's tokens exist */
+  --color-*: initial;
+  --font-*: initial;
+  --radius-*: initial;
+
+  /* palette, as start.mjs css printed it */
+  --color-paper: #ffffff;
+  --color-surface: #e3e5e4;
+  --color-ink: #404b4c;
+  --color-muted: #464646;
+  --color-accent: #04535e;
+  --color-accent-ink: #ffffff;
+  --color-inv: #404b4c;
+  --color-inv-surface: #2f3738;
+  --color-inv-ink: #ffffff;
+  --color-inv-muted: #e6e6e6;
+
+  /* type */
+  --font-display: "Host Grotesk", system-ui, sans-serif;
+  --font-text: "Host Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  /* spacing: the kit's --s-1 .. --s-10 scale (4, 8, 12, 16, 24, 32, 48, 64, 96, 128) */
+  --spacing: 4px;
+  --spacing-s1: 4px;
+  --spacing-s2: 8px;
+  --spacing-s3: 12px;
+  --spacing-s4: 16px;
+  --spacing-s5: 24px;
+  --spacing-s6: 32px;
+  --spacing-s7: 48px;
+  --spacing-s8: 64px;
+  --spacing-s9: 96px;
+  --spacing-s10: 128px;
+
+  /* radius: the kit's soft set */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  --breakpoint-md: 640px;
+  --breakpoint-lg: 1024px;
+}

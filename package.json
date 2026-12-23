@@ -1,0 +1,13 @@
+{
+  "name": "jorge-escudero-portfolio",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i src/tailwind.css -o assets/site.css --minify",
+    "watch:css": "tailwindcss -i src/tailwind.css -o assets/site.css --watch",
+    "build:site": "npm run build:css && node scripts/build-site.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
